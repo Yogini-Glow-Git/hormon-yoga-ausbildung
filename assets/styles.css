@@ -224,6 +224,27 @@ details.qa p { padding-bottom: 1rem; font-size: .98rem; }
 .page-head h1 { margin-top: .5rem; max-width: 22ch; }
 .page-head .lead { font-size: clamp(1.05rem,1rem + .4vw,1.22rem); color: var(--ink); max-width: 62ch; margin-top: 1rem; }
 
+/* ---------- Inhaltsseiten: bildlicher Hero ---------- */
+.page-hero { background: radial-gradient(900px 380px at 92% -20%, rgba(176,222,246,.32), transparent 60%), radial-gradient(720px 360px at -5% 0%, rgba(252,190,255,.30), transparent 55%), var(--soft); padding-block: clamp(1.4rem,4vw,2rem) clamp(2.2rem,5vw,3.2rem); }
+.page-hero__grid { display: grid; grid-template-columns: 1.25fr .9fr; gap: clamp(1.5rem,4vw,2.6rem); align-items: center; }
+.page-hero h1 { margin-top: .5rem; max-width: 18ch; }
+.page-hero .lead { font-size: clamp(1.05rem,1rem + .4vw,1.22rem); color: var(--ink); max-width: 54ch; margin-top: 1rem; }
+.page-hero__media { margin: 0; }
+.page-hero__media img { width: 100%; border-radius: var(--radius); object-fit: cover; aspect-ratio: 4 / 3; box-shadow: var(--shadow); border: 1px solid var(--line); display: block; }
+@media (max-width: 900px) { .page-hero__grid { grid-template-columns: 1fr; } .page-hero__media { order: -1; } .page-hero__media img { aspect-ratio: 16 / 9; } }
+
+/* ---------- Format-Badges (Anbieter-Tabelle) ---------- */
+.fmt { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .02em; padding: .16rem .6rem; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.fmt--online { background: rgba(176,222,246,.38); color: #2a6a8f; }
+.fmt--praesenz { background: rgba(252,190,255,.30); color: #8f3d86; }
+.fmt--hybrid { background: rgba(206,189,255,.38); color: #5b48ad; }
+
+/* ---------- Anbieter-Filter (leichte Umschaltung) ---------- */
+.filterbar { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1rem .4rem; }
+.filterbar button { font-family: "Josefin Sans", sans-serif; font-size: .86rem; font-weight: 500; padding: .4rem 1rem; border-radius: 999px; border: 1.5px solid var(--lav-200); background: var(--white); color: var(--ink); cursor: pointer; transition: background .15s, border-color .15s; }
+.filterbar button:hover { background: var(--soft); }
+.filterbar button[aria-pressed="true"] { background: var(--ink); color: var(--white); border-color: var(--ink); }
+
 /* ---------- Autorenbox (E-E-A-T) ---------- */
 .author-box { display: flex; gap: 1rem; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1.2rem; box-shadow: var(--shadow-sm); margin-top: 1.5rem; max-width: 560px; }
 .author-box .avatar { flex: 0 0 auto; width: 52px; height: 52px; border-radius: 50%; background: var(--holo); display: grid; place-items: center; font-family: "DM Serif Display", serif; font-size: 1.4rem; color: var(--ink); }
