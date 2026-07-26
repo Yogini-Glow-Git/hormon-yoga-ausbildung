@@ -1,0 +1,19 @@
+# --- Wissensschicht (LLM-Wiki) — wird NICHT deployed ---
+/raw/
+/wiki/
+/templates/
+/CLAUDE.md
+/index.md
+/log.md
+/FOTO-TODO.md
+/.agents/
+/.claude/
+
+# --- Bild-Originale ausschließen, nur web-optimierte img/web/ deployen ---
+/img/*
+!/img/web/
+
+# --- Tooling / OS ---
+node_modules/
+.DS_Store
+Thumbs.db

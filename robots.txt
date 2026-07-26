@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Wissensschicht (LLM-Wiki) nicht crawlen – nur die Website ist öffentlich
+Disallow: /raw/
+Disallow: /wiki/
+Disallow: /templates/
+Disallow: /CLAUDE.md
+Disallow: /index.md
+Disallow: /log.md
+
+Sitemap: https://hormon-yoga-ausbildung.de/sitemap.xml
